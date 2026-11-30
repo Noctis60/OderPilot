@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — OrderPilot</title>
+  <meta name="description" content="Contactez l'équipe OrderPilot pour toute question sur le suivi des commandes de cuisines.">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" href="images/favicon.png">
+
+  <!-- Polices Google : Inter (texte) et Manrope (titres) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@600;700&display=swap">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Icônes : dessinées une seule fois ici, puis appelées avec <use href="#icon-nom"> -->
+  <svg class="sprite" aria-hidden="true">
+    <symbol id="icon-arrow" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></symbol>
+    <symbol id="icon-box" viewBox="0 0 24 24"><path d="m4 7 8-4 8 4-8 4-8-4Z"/><path d="m4 7 8 4 8-4v10l-8 4-8-4V7Z"/><path d="M12 11v10"/></symbol>
+    <symbol id="icon-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+    <symbol id="icon-chevron" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></symbol>
+    <symbol id="icon-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="icon-close" viewBox="0 0 24 24"><path d="m6 6 12 12"/><path d="M18 6 6 18"/></symbol>
+    <symbol id="icon-eye" viewBox="0 0 24 24"><path d="M2.5 12s3.5-6 9.5-6 9.5 6 9.5 6-3.5 6-9.5 6-9.5-6-9.5-6Z"/><circle cx="12" cy="12" r="2.5"/></symbol>
+    <symbol id="icon-layers" viewBox="0 0 24 24"><path d="m12 3-9 5 9 5 9-5-9-5Z"/><path d="m3 12 9 5 9-5"/><path d="m3 16 9 5 9-5"/></symbol>
+    <symbol id="icon-menu" viewBox="0 0 24 24"><path d="M4 7h16"/><path d="M4 12h16"/><path d="M4 17h16"/></symbol>
+    <symbol id="icon-message" viewBox="0 0 24 24"><path d="M21 14a4 4 0 0 1-4 4H8l-5 3V7a4 4 0 0 1 4-4h10a4 4 0 0 1 4 4v7Z"/><path d="M8 9h8M8 13h5"/></symbol>
+    <symbol id="icon-package" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="15" rx="2"/><path d="M8 5V3h8v2M3 10h18M9 14h6"/></symbol>
+    <symbol id="icon-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></symbol>
+  </svg>
+
+  <div class="app-shell">
+
+    <!-- ===== EN-TÊTE ===== -->
+    <header class="header">
+      <div class="container nav-wrap">
+        <a class="logo-link" href="index.html" aria-label="Accueil OrderPilot">
+          <div class="logo">
+            <span class="logo-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+            <span>OrderPilot</span>
+          </div>
+        </a>
+
+        <nav class="nav-links" id="menu" aria-label="Navigation principale">
+          <a href="fonctionnalites.html">Fonctionnalités</a>
+          <a href="index.html#solution">La solution</a>
+          <a href="demonstration.html">Démonstration</a>
+          <a href="contact.html" class="nav-active">Contact</a>
+          <div class="mobile-demo"><a class="button button-primary" href="demonstration.html">Demander une démonstration <svg class="icon" width="18" height="18" aria-hidden="true"><use href="#icon-arrow"/></svg></a></div>
+        </nav>
+
+        <div class="desktop-demo"><a class="button button-primary" href="demonstration.html">Demander une démonstration <svg class="icon" width="18" height="18" aria-hidden="true"><use href="#icon-arrow"/></svg></a></div>
+
+        <button class="menu-button" id="menu-button" type="button" aria-label="Ouvrir le menu" aria-expanded="false">
+          <svg class="icon icon-menu" width="24" height="24" aria-hidden="true"><use href="#icon-menu"/></svg>
+          <svg class="icon icon-close" width="24" height="24" aria-hidden="true" hidden><use href="#icon-close"/></svg>
+        </button>
+      </div>
+    </header>
+
+    <!-- ===== CONTENU ===== -->
+    <main class="form-page">
+
+      <section class="form-hero">
+        <div class="container form-grid">
+
+          <!-- Texte à gauche -->
+          <div class="form-copy">
+            <span class="eyebrow">Nous contacter</span>
+            <h1>Une question sur OrderPilot ?</h1>
+            <p>Écrivez-nous pour en savoir plus sur la solution, sa démarche ou son développement.</p>
+            <div class="form-points">
+              <div><span><svg class="icon" width="15" height="15" aria-hidden="true"><use href="#icon-check"/></svg></span>Une réponse professionnelle</div>
+              <div><span><svg class="icon" width="15" height="15" aria-hidden="true"><use href="#icon-check"/></svg></span>Aucune coordonnée inventée</div>
+              <div><span><svg class="icon" width="15" height="15" aria-hidden="true"><use href="#icon-check"/></svg></span>Un échange confidentiel</div>
+            </div>
+          </div>
+
+          <!-- Carte du formulaire à droite -->
+          <div class="form-card">
+
+            <!-- Message affiché après l'envoi (caché au départ, voir js/script.js) -->
+            <div class="success-message" id="success-message" hidden>
+              <span><svg class="icon" width="28" height="28" aria-hidden="true"><use href="#icon-check"/></svg></span>
+              <h2>Votre demande est prête.</h2>
+              <p>Cette maquette n’envoie pas encore les formulaires. Dans la version finale, une confirmation vous serait adressée ici.</p>
+              <button type="button" id="back-button">Revenir au formulaire</button>
+            </div>
+
+            <form id="form">
+              <div class="form-card-heading">
+                <h2>Votre message</h2>
+                <p>Tous les champs marqués d’un astérisque sont requis.</p>
+              </div>
+              <div class="fields">
+                <label class="field"><span>Nom<i>*</i></span><input name="name" type="text" placeholder="Votre nom" required></label>
+                <label class="field"><span>E-mail professionnel<i>*</i></span><input name="email" type="email" placeholder="nom@entreprise.fr" required></label>
+                <label class="field"><span>Votre message<i>*</i></span><textarea name="message" placeholder="Comment pouvons-nous vous aider ?" required rows="5"></textarea></label>
+              </div>
+              <button class="button button-primary" type="submit">Envoyer mon message <svg class="icon" width="18" height="18" aria-hidden="true"><use href="#icon-arrow"/></svg></button>
+              <small class="prototype-note">Formulaire de démonstration — aucun envoi réel.</small>
+            </form>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- Coordonnées -->
+      <section class="contact-info">
+        <div class="container">
+          <div>
+            <span class="eyebrow">Coordonnées</span>
+            <h2>Informations à compléter</h2>
+            <p>Les coordonnées professionnelles seront publiées ici lorsqu’elles seront disponibles.</p>
+          </div>
+          <div class="contact-value">
+            <small>Proposition de valeur</small>
+            <strong>Un suivi de commandes plus clair, pour les professionnels de la cuisine.</strong>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- ===== PIED DE PAGE ===== -->
+    <footer class="footer">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <div class="logo logo-light">
+            <span class="logo-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+            <span>OrderPilot</span>
+          </div>
+          <p>Un suivi plus clair des commandes de cuisines, pensé pour les professionnels.</p>
+        </div>
+        <div>
+          <h3>Navigation</h3>
+          <a href="index.html">Accueil</a>
+          <a href="fonctionnalites.html">Fonctionnalités</a>
+          <a href="a-propos.html">À propos</a>
+        </div>
+        <div>
+          <h3>Nous contacter</h3>
+          <a href="demonstration.html">Demander une démonstration</a>
+          <a href="contact.html">Contact</a>
+          <span>Coordonnées à venir</span>
+        </div>
+      </div>
+      <div class="container footer-bottom">
+        <span>© 2025 OrderPilot</span>
+        <div>
+          <a href="#">Mentions légales</a>
+          <a href="#">Politique de confidentialité</a>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

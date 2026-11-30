@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Logiciel de suivi de commandes de cuisines — OrderPilot</title>
+  <meta name="description" content="OrderPilot : logiciel de suivi de commandes de cuisines pour cuisinistes. Centralisez vos commandes fournisseurs, repérez les pièces manquantes et les retards de livraison.">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" href="images/favicon.png">
+
+  <!-- Polices Google : Inter (texte) et Manrope (titres) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@600;700&display=swap">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Icônes : dessinées une seule fois ici, puis appelées avec <use href="#icon-nom"> -->
+  <svg class="sprite" aria-hidden="true">
+    <symbol id="icon-arrow" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></symbol>
+    <symbol id="icon-box" viewBox="0 0 24 24"><path d="m4 7 8-4 8 4-8 4-8-4Z"/><path d="m4 7 8 4 8-4v10l-8 4-8-4V7Z"/><path d="M12 11v10"/></symbol>
+    <symbol id="icon-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+    <symbol id="icon-chevron" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></symbol>
+    <symbol id="icon-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="icon-close" viewBox="0 0 24 24"><path d="m6 6 12 12"/><path d="M18 6 6 18"/></symbol>
+    <symbol id="icon-eye" viewBox="0 0 24 24"><path d="M2.5 12s3.5-6 9.5-6 9.5 6 9.5 6-3.5 6-9.5 6-9.5-6-9.5-6Z"/><circle cx="12" cy="12" r="2.5"/></symbol>
+    <symbol id="icon-layers" viewBox="0 0 24 24"><path d="m12 3-9 5 9 5 9-5-9-5Z"/><path d="m3 12 9 5 9-5"/><path d="m3 16 9 5 9-5"/></symbol>
+    <symbol id="icon-menu" viewBox="0 0 24 24"><path d="M4 7h16"/><path d="M4 12h16"/><path d="M4 17h16"/></symbol>
+    <symbol id="icon-message" viewBox="0 0 24 24"><path d="M21 14a4 4 0 0 1-4 4H8l-5 3V7a4 4 0 0 1 4-4h10a4 4 0 0 1 4 4v7Z"/><path d="M8 9h8M8 13h5"/></symbol>
+    <symbol id="icon-package" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="15" rx="2"/><path d="M8 5V3h8v2M3 10h18M9 14h6"/></symbol>
+    <symbol id="icon-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></symbol>
+  </svg>
+
+  <div class="app-shell">
+
+    <!-- ===== EN-TÊTE ===== -->
+    <header class="header">
+      <div class="container nav-wrap">
+        <a class="logo-link" href="index.html" aria-label="Accueil OrderPilot">
+          <div class="logo">
+            <span class="logo-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+            <span>OrderPilot</span>
+          </div>
+        </a>
+
+        <nav class="nav-links" id="menu" aria-label="Navigation principale">
+          <a href="fonctionnalites.html">Fonctionnalités</a>
+          <a href="index.html#solution">La solution</a>
+          <a href="demonstration.html">Démonstration</a>
+          <a href="contact.html">Contact</a>
+          <div class="mobile-demo"><a class="button button-primary" href="demonstration.html">Demander une démonstration <svg class="icon" width="18" height="18" aria-hidden="true"><use href="#icon-arrow"/></svg></a></div>
+        </nav>
+
+        <div class="desktop-demo"><a class="button button-primary" href="demonstration.html">Demander une démonstration <svg class="icon" width="18" height="18" aria-hidden="true"><use href="#icon-arrow"/></svg></a></div>
+
+        <button class="menu-button" id="menu-button" type="button" aria-label="Ouvrir le menu" aria-expanded="false">
+          <svg class="icon icon-menu" width="24" height="24" aria-hidden="true"><use href="#icon-menu"/></svg>
+          <svg class="icon icon-close" width="24" height="24" aria-hidden="true" hidden><use href="#icon-close"/></svg>
+        </button>
+      </div>
+    </header>
+
+    <!-- ===== CONTENU ===== -->
+    <main>
+
+      <!-- Hero -->
+      <section class="hero">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <span class="eyebrow">Le suivi de commandes, autrement</span>
+            <h1>Vos commandes de cuisines. <em>Un suivi plus clair.</em></h1>
+            <p>Centralisez le suivi des commandes, repérez les pièces manquantes et facilitez la communication avec vos clients.</p>
+            <div class="button-row">
+              <a class="button button-primary" href="demonstration.html">Demander une démonstration <svg class="icon" width="18" height="18" aria-hidden="true"><use href="#icon-arrow"/></svg></a>
+              <a class="button button-secondary" href="#solution">Découvrir la solution <svg class="icon" width="18" height="18" aria-hidden="true"><use href="#icon-arrow"/></svg></a>
+            </div>
+            <div class="hero-note"><span><svg class="icon" width="15" height="15" aria-hidden="true"><use href="#icon-check"/></svg></span>Une solution pensée pour les professionnels de la cuisine</div>
+          </div>
+          <div class="hero-visual">
+            <div class="material-swatch"><img src="images/cuisine-hero.jpg" alt="Cuisine contemporaine aménagée, avec plan de travail clair et façades bois" width="1200" height="900" fetchpriority="high" onerror="this.remove()"></div>
+            <div class="order-mockup compact">
+              <div class="mockup-top">
+                <div class="mockup-dots"><i></i><i></i><i></i></div>
+                <span>Maquette illustrative</span>
+              </div>
+              <div class="mockup-body">
+                <aside class="mockup-sidebar">
+                  <div class="logo">
+                    <span class="logo-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+                    <span>OrderPilot</span>
+                  </div>
+                  <div class="side-line active"></div>
+                  <div class="side-line"></div>
+                  <div class="side-line short"></div>
+                </aside>
+                <div class="mockup-content">
+                  <div class="mockup-heading">
+                    <div>
+                      <small>Suivi de commande</small>
+                      <strong>Cuisine Martin</strong>
+                    </div>
+                    <span class="status status-warning"><i></i>En attente</span>
+                  </div>
+                  <div class="progress-label"><span>Avancement du dossier</span><strong>2 / 3 reçus</strong></div>
+                  <div class="progress"><i></i></div>
+                  <div class="component-list">
+                    <div>
+                      <span class="component-icon"><svg class="icon" width="17" height="17" aria-hidden="true"><use href="#icon-box"/></svg></span>
+                      <span><strong>Meubles</strong><small>Réception confirmée</small></span>
+                      <span class="status status-success"><i></i>Reçu</span>
+                    </div>
+                    <div>
+                      <span class="component-icon"><svg class="icon" width="17" height="17" aria-hidden="true"><use href="#icon-layers"/></svg></span>
+                      <span><strong>Plan de travail</strong><small>Composant à recevoir</small></span>
+                      <span class="status status-warning"><i></i>En attente</span>
+                    </div>
+                    <div>
+                      <span class="component-icon"><svg class="icon" width="17" height="17" aria-hidden="true"><use href="#icon-box"/></svg></span>
+                      <span><strong>Évier</strong><small>Réception confirmée</small></span>
+                      <span class="status status-success"><i></i>Reçu</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="floating-note">
+              <span><svg class="icon" width="17" height="17" aria-hidden="true"><use href="#icon-check"/></svg></span>
+              <div><strong>Information centralisée</strong><small>Une lecture plus simple du dossier</small></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Problèmes -->
+      <section class="section problems-section">
+        <div class="container">
+          <div class="section-title">
+            <span class="eyebrow">Sur le terrain</span>
+            <h2>Quand le suivi devient difficile à lire</h2>
+            <p>Certaines situations peuvent compliquer le quotidien des équipes et la relation avec le client.</p>
+          </div>
+          <div class="problems-grid">
+            <article class="problem">
+              <span class="problem-number">01</span>
+              <span class="line-icon"><svg class="icon" width="25" height="25" aria-hidden="true"><use href="#icon-box"/></svg></span>
+              <h3>Une commande incomplète</h3>
+              <p>Une pièce signalée comme manquante peut compliquer l’avancement d’un dossier.</p>
+            </article>
+            <article class="problem">
+              <span class="problem-number">02</span>
+              <span class="line-icon"><svg class="icon" width="25" height="25" aria-hidden="true"><use href="#icon-clock"/></svg></span>
+              <h3>Un retard peu lisible</h3>
+              <p>Sans vue d’ensemble, identifier ce qui bloque peut demander du temps.</p>
+            </article>
+            <article class="problem">
+              <span class="problem-number">03</span>
+              <span class="line-icon"><svg class="icon" width="25" height="25" aria-hidden="true"><use href="#icon-layers"/></svg></span>
+              <h3>Des informations dispersées</h3>
+              <p>Quand les données de commande sont réparties entre plusieurs outils, les retrouver prend du temps.</p>
+            </article>
+            <article class="problem">
+              <span class="problem-number">04</span>
+              <span class="line-icon"><svg class="icon" width="25" height="25" aria-hidden="true"><use href="#icon-message"/></svg></span>
+              <h3>Un client en attente</h3>
+              <p>Lorsque l’information est dispersée, répondre clairement devient plus difficile.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Solution -->
+      <section class="section solution-section" id="solution">
+        <div class="container solution-grid">
+          <div>
+            <div class="section-title">
+              <span class="eyebrow">La solution OrderPilot</span>
+              <h2>Une information structurée, du dossier jusqu’au client</h2>
+              <p>OrderPilot vise à rassembler les informations utiles pour rendre l’avancement des commandes plus lisible.</p>
+            </div>
+            <div class="statement"><span>01</span><p>Chaque commande regroupe ses composants et leur statut de suivi.</p></div>
+            <div class="statement"><span>02</span><p>Les éléments en attente restent visibles pour faciliter le suivi.</p></div>
+            <div class="statement"><span>03</span><p>L’information utile peut être présentée plus clairement au client.</p></div>
+          </div>
+          <div class="flow-visual">
+            <div class="flow-card focus">
+              <span><svg class="icon" width="20" height="20" aria-hidden="true"><use href="#icon-package"/></svg></span>
+              <div><small>Commande</small><strong>Cuisine Martin</strong></div>
+            </div>
+            <div class="flow-line"><i></i><i></i><i></i></div>
+            <div class="flow-middle">
+              <div class="flow-card">
+                <span><svg class="icon" width="20" height="20" aria-hidden="true"><use href="#icon-box"/></svg></span>
+                <div><small>Composants</small><strong>3 éléments</strong></div>
+              </div>
+              <div class="flow-card">
+                <span><svg class="icon" width="20" height="20" aria-hidden="true"><use href="#icon-clock"/></svg></span>
+                <div><small>Statuts</small><strong>1 en attente</strong></div>
+              </div>
+            </div>
+            <div class="flow-line"><i></i><i></i><i></i></div>
+            <div class="flow-card copper">
+              <span><svg class="icon" width="20" height="20" aria-hidden="true"><use href="#icon-message"/></svg></span>
+              <div><small>Information client</small><strong>Suivi lisible</strong></div>
+            </div>
+            <small class="illustrative-label">Parcours illustratif des informations</small>
+          </div>
+        </div>
+      </section>
+
+      <!-- Fonctionnalités (aperçu) -->
+      <section class="section features-section">
+        <div class="container">
+          <div class="section-title center">
+            <span class="eyebrow">Fonctionnalités</span>
+            <h2>L’essentiel pour mieux suivre</h2>
+            <p>Un périmètre volontairement clair, centré sur le suivi des commandes de cuisines.</p>
+          </div>
+          <div class="features-grid">
+            <article class="feature-card">
+              <div class="feature-top"><span class="icon-box"><svg class="icon" width="20" height="20" aria-hidden="true"><use href="#icon-package"/></svg></span><small>01</small></div>
+              <span class="card-label">Suivi des commandes</span>
+              <h3>Gardez une vue d’ensemble</h3>
+              <p>Visualisez les dossiers et leur état d’avancement depuis un espace structuré.</p>
+              <div class="benefit"><svg class="icon" width="16" height="16" aria-hidden="true"><use href="#icon-check"/></svg><span>Une lecture plus rapide de chaque commande.</span></div>
+            </article>
+            <article class="feature-card">
+              <div class="feature-top"><span class="icon-box"><svg class="icon" width="20" height="20" aria-hidden="true"><use href="#icon-layers"/></svg></span><small>02</small></div>
+              <span class="card-label">Pièces manquantes</span>
+              <h3>Repérez ce qui reste à recevoir</h3>
+              <p>Identifiez les composants signalés comme manquants ou encore en attente.</p>
+              <div class="benefit"><svg class="icon" width="16" height="16" aria-hidden="true"><use href="#icon-check"/></svg><span>Les points de vigilance restent visibles.</span></div>
+            </article>
+            <article class="feature-card">
+              <div class="feature-top"><span class="icon-box"><svg class="icon" width="20" height="20" aria-hidden="true"><use href="#icon-eye"/></svg></span><small>03</small></div>
+              <span class="card-label">Visibilité client</span>
+              <h3>Partagez une information plus claire</h3>
+              <p>Présentez les informations de suivi utiles pour répondre aux demandes du client.</p>
+              <div class="benefit"><svg class="icon" width="16" height="16" aria-hidden="true"><use href="#icon-check"/></svg><span>Une communication plus simple à préparer.</span></div>
+            </article>
+          </div>
+          <div class="center-button"><a class="button button-secondary" href="fonctionnalites.html">Voir toutes les fonctionnalités <svg class="icon" width="18" height="18" aria-hidden="true"><use href="#icon-arrow"/></svg></a></div>
+        </div>
+      </section>
+
+      <!-- Démonstration visuelle -->
+      <section class="section demo-visual-section">
+        <div class="container">
+          <div class="demo-heading">
+            <div class="section-title">
+              <span class="eyebrow">Démonstration visuelle</span>
+              <h2>Un dossier lisible en un regard</h2>
+              <p>Une représentation fictive pour illustrer le fonctionnement envisagé d’OrderPilot.</p>
+            </div>
+            <span class="fiction-label">Données fictives</span>
+          </div>
+          <div class="order-mockup">
+            <div class="mockup-top">
+              <div class="mockup-dots"><i></i><i></i><i></i></div>
+              <span>Maquette illustrative</span>
+            </div>
+            <div class="mockup-body">
+              <aside class="mockup-sidebar">
+                <div class="logo">
+                  <span class="logo-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+                  <span>OrderPilot</span>
+                </div>
+                <div class="side-line active"></div>
+                <div class="side-line"></div>
+                <div class="side-line short"></div>
+              </aside>
+              <div class="mockup-content">
+                <div class="mockup-heading">
+                  <div>
+                    <small>Suivi de commande</small>
+                    <strong>Cuisine Martin</strong>
+                  </div>
+                  <span class="status status-warning"><i></i>En attente</span>
+                </div>
+                <div class="progress-label"><span>Avancement du dossier</span><strong>2 / 3 reçus</strong></div>
+                <div class="progress"><i></i></div>
+                <div class="component-list">
+                  <div>
+                    <span class="component-icon"><svg class="icon" width="17" height="17" aria-hidden="true"><use href="#icon-box"/></svg></span>
+                    <span><strong>Meubles</strong><small>Réception confirmée</small></span>
+                    <span class="status status-success"><i></i>Reçu</span>
+                  </div>
+                  <div>
+                    <span class="component-icon"><svg class="icon" width="17" height="17" aria-hidden="true"><use href="#icon-layers"/></svg></span>
+                    <span><strong>Plan de travail</strong><small>Composant à recevoir</small></span>
+                    <span class="status status-warning"><i></i>En attente</span>
+                  </div>
+                  <div>
+                    <span class="component-icon"><svg class="icon" width="17" height="17" aria-hidden="true"><use href="#icon-box"/></svg></span>
+                    <span><strong>Évier</strong><small>Réception confirmée</small></span>
+                    <span class="status status-success"><i></i>Reçu</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <p class="concept-note">Aperçu conceptuel : les fonctionnalités présentées sont en cours de conception. Données fictives.</p>
+        </div>
+      </section>
+
+      <!-- Comment ça fonctionne -->
+      <section class="section steps-section">
+        <div class="container">
+          <div class="section-title center">
+            <span class="eyebrow">Comment ça fonctionne</span>
+            <h2>Trois étapes pour un suivi plus lisible</h2>
+          </div>
+          <div class="steps">
+            <div class="step">
+              <span class="step-number">01</span>
+              <span class="icon-box"><svg class="icon" width="20" height="20" aria-hidden="true"><use href="#icon-package"/></svg></span>
+              <h3>Centraliser</h3>
+              <p>Rassemblez les informations de la commande au même endroit.</p>
+            </div>
+            <div class="step">
+              <span class="step-number">02</span>
+              <span class="icon-box"><svg class="icon" width="20" height="20" aria-hidden="true"><use href="#icon-clock"/></svg></span>
+              <h3>Suivre</h3>
+              <p>Suivez l’avancement et repérez les éléments bloquants.</p>
+            </div>
+            <div class="step">
+              <span class="step-number">03</span>
+              <span class="icon-box"><svg class="icon" width="20" height="20" aria-hidden="true"><use href="#icon-message"/></svg></span>
+              <h3>Partager</h3>
+              <p>Partagez des informations plus claires avec les personnes concernées.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Pour qui ? -->
+      <section class="section audience-section">
+        <div class="container audience-grid">
+          <div class="section-title">
+            <span class="eyebrow">Pour qui ?</span>
+            <h2>Pensé pour celles et ceux qui suivent les projets cuisine</h2>
+            <p>Des profils différents, réunis autour d’un même besoin : accéder à une information plus claire.</p>
+          </div>
+          <div class="audience-list">
+            <article>
+              <span>01</span>
+              <div>
+                <h3>Cuisinistes indépendants</h3>
+                <p>Structurer le suivi des dossiers sans alourdir le quotidien.</p>
+              </div>
+              <svg class="icon" width="20" height="20" aria-hidden="true"><use href="#icon-chevron"/></svg>
+            </article>
+            <article>
+              <span>02</span>
+              <div>
+                <h3>Responsables de magasins</h3>
+                <p>Conserver une vue plus lisible de l’avancement des commandes.</p>
+              </div>
+              <svg class="icon" width="20" height="20" aria-hidden="true"><use href="#icon-chevron"/></svg>
+            </article>
+            <article>
+              <span>03</span>
+              <div>
+                <h3>Concepteurs-vendeurs</h3>
+                <p>Retrouver l’information utile pour mieux renseigner les clients.</p>
+              </div>
+              <svg class="icon" width="20" height="20" aria-hidden="true"><use href="#icon-chevron"/></svg>
+            </article>
+            <article>
+              <span>04</span>
+              <div>
+                <h3>Gestionnaires de commandes</h3>
+                <p>Repérer plus facilement les pièces en attente et les commandes à relancer.</p>
+              </div>
+              <svg class="icon" width="20" height="20" aria-hidden="true"><use href="#icon-chevron"/></svg>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- À propos (aperçu) -->
+      <section class="section about-teaser">
+        <div class="container about-grid">
+          <div class="about-art">
+            <div class="wood-panel"></div>
+            <img src="images/showroom.jpg" alt="Concepteur-vendeur consultant un dossier de commande dans un showroom de cuisines" width="900" height="860" loading="lazy" onerror="this.remove()">
+            <div class="quote-card"><span>“</span><p>Rendre le suivi plus clair, c’est d’abord rendre l’information plus accessible.</p></div>
+          </div>
+          <div>
+            <div class="section-title">
+              <span class="eyebrow">À propos</span>
+              <h2>Un projet né d’une réalité de terrain</h2>
+              <p>Une expérience du secteur a mis en évidence les difficultés que peuvent créer les commandes incomplètes, les retards et une information dispersée.</p>
+            </div>
+            <p class="about-extra">OrderPilot porte une ambition simple : aider les professionnels à suivre plus sereinement l’avancement de leurs dossiers.</p>
+            <a class="button button-secondary" href="a-propos.html">Découvrir notre démarche <svg class="icon" width="18" height="18" aria-hidden="true"><use href="#icon-arrow"/></svg></a>
+          </div>
+        </div>
+      </section>
+
+      <section class="cta-section">
+        <div class="container cta-inner">
+          <span class="eyebrow eyebrow-light">Échangeons sur vos besoins</span>
+          <h2>Donnez plus de visibilité au suivi de vos commandes.</h2>
+          <p>Découvrez comment OrderPilot pourrait s’intégrer à votre organisation.</p>
+          <a class="button button-light" href="demonstration.html">Demander une démonstration <svg class="icon" width="18" height="18" aria-hidden="true"><use href="#icon-arrow"/></svg></a>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- ===== PIED DE PAGE ===== -->
+    <footer class="footer">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <div class="logo logo-light">
+            <span class="logo-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+            <span>OrderPilot</span>
+          </div>
+          <p>Un suivi plus clair des commandes de cuisines, pensé pour les professionnels.</p>
+        </div>
+        <div>
+          <h3>Navigation</h3>
+          <a href="index.html">Accueil</a>
+          <a href="fonctionnalites.html">Fonctionnalités</a>
+          <a href="a-propos.html">À propos</a>
+        </div>
+        <div>
+          <h3>Nous contacter</h3>
+          <a href="demonstration.html">Demander une démonstration</a>
+          <a href="contact.html">Contact</a>
+          <span>Coordonnées à venir</span>
+        </div>
+      </div>
+      <div class="container footer-bottom">
+        <span>© 2025 OrderPilot</span>
+        <div>
+          <a href="#">Mentions légales</a>
+          <a href="#">Politique de confidentialité</a>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
