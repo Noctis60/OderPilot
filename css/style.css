@@ -50,14 +50,14 @@ html {
 body {
   color: var(--ink);
   background: var(--ivory);
-  font-family: 'Inter', sans-serif;
+  font-family: "Inter", sans-serif;
   -webkit-font-smoothing: antialiased;
 }
 
 h1,
 h2,
 h3 {
-  font-family: 'Manrope', sans-serif;
+  font-family: "Manrope", sans-serif;
   font-size: inherit;
   font-weight: inherit;
 }
@@ -161,8 +161,8 @@ textarea {
 
 .header {
   height: 82px;
-  background: rgba(245,242,235,.96);
-  border-bottom: 1px solid rgba(23,63,53,.1);
+  background: rgba(245, 242, 235, 0.96);
+  border-bottom: 1px solid rgba(23, 63, 53, 0.1);
   position: sticky;
   top: 0;
   z-index: 50;
@@ -184,13 +184,13 @@ textarea {
 
 .logo {
   color: var(--green);
-  font-family: 'Manrope', sans-serif;
+  font-family: "Manrope", sans-serif;
   font-weight: 700;
   font-size: 20px;
   display: flex;
   align-items: center;
   gap: 10px;
-  letter-spacing: -.4px;
+  letter-spacing: -0.4px;
 }
 
 .logo-light {
@@ -250,14 +250,14 @@ textarea {
 }
 
 .nav-links > a::after {
-  content: '';
+  content: "";
   position: absolute;
   left: 0;
   right: 100%;
   height: 2px;
   background: var(--copper);
   bottom: 3px;
-  transition: right .2s;
+  transition: right 0.2s;
 }
 
 .nav-links > a:hover,
@@ -284,7 +284,10 @@ textarea {
   gap: 10px;
   font-size: 14px;
   font-weight: 600;
-  transition: transform .2s, background .2s, color .2s;
+  transition:
+    transform 0.2s,
+    background 0.2s,
+    color 0.2s;
 }
 
 .button:hover {
@@ -303,12 +306,12 @@ textarea {
 .button-secondary {
   color: var(--green);
   background: transparent;
-  border-color: rgba(23,63,53,.35);
+  border-color: rgba(23, 63, 53, 0.35);
 }
 
 .button-secondary:hover {
   border-color: var(--green);
-  background: rgba(23,63,53,.04);
+  background: rgba(23, 63, 53, 0.04);
 }
 
 .button-light {
@@ -337,11 +340,11 @@ textarea {
 }
 
 .hero::before {
-  content: '';
+  content: "";
   position: absolute;
   width: 360px;
   height: 360px;
-  border: 1px solid rgba(23,63,53,.08);
+  border: 1px solid rgba(23, 63, 53, 0.08);
   border-radius: 50%;
   left: -210px;
   top: 70px;
@@ -349,7 +352,7 @@ textarea {
 
 .hero-grid {
   display: grid;
-  grid-template-columns: .9fr 1.1fr;
+  grid-template-columns: 0.9fr 1.1fr;
   gap: 72px;
   align-items: center;
 }
@@ -366,7 +369,7 @@ textarea {
 }
 
 .eyebrow::before {
-  content: '';
+  content: "";
   width: 24px;
   height: 2px;
   background: var(--copper);
@@ -415,7 +418,7 @@ textarea {
   display: grid;
   place-items: center;
   color: var(--green);
-  background: rgba(214,163,106,.25);
+  background: rgba(214, 163, 106, 0.25);
 }
 
 .hero-visual {
@@ -430,7 +433,11 @@ textarea {
   right: -60px;
   top: 0;
   background: #ded6c7;
-  background-image: repeating-linear-gradient(105deg, transparent 0 18px, rgba(255,255,255,.17) 19px 20px);
+  background-image: repeating-linear-gradient(
+    105deg,
+    transparent 0 18px,
+    rgba(255, 255, 255, 0.17) 19px 20px
+  );
   border-radius: 2px;
 }
 
@@ -440,7 +447,7 @@ textarea {
   right: -10px;
   background: white;
   padding: 14px 18px;
-  box-shadow: 0 18px 45px rgba(25,42,36,.15);
+  box-shadow: 0 18px 45px rgba(25, 42, 36, 0.15);
   display: flex;
   align-items: center;
   gap: 12px;
@@ -479,10 +486,10 @@ textarea {
 .order-mockup {
   background: white;
   border-radius: 8px;
-  box-shadow: 0 28px 80px rgba(25,42,36,.16);
+  box-shadow: 0 28px 80px rgba(25, 42, 36, 0.16);
   overflow: hidden;
   position: relative;
-  border: 1px solid rgba(23,63,53,.1);
+  border: 1px solid rgba(23, 63, 53, 0.1);
 }
 
 .mockup-top {
@@ -606,7 +613,7 @@ textarea {
 }
 
 .mockup-heading strong {
-  font-family: 'Manrope';
+  font-family: "Manrope";
   color: var(--green);
   font-size: 19px;
 }
@@ -753,7 +760,7 @@ textarea {
 
 .problems-grid {
   display: grid;
-  grid-template-columns: repeat(3,1fr);
+  grid-template-columns: repeat(3, 1fr);
   margin-top: 64px;
 }
 
@@ -775,8 +782,8 @@ textarea {
   position: absolute;
   right: 20px;
   top: 0;
-  font: 600 42px 'Manrope';
-  color: rgba(23,63,53,.07);
+  font: 600 42px "Manrope";
+  color: rgba(23, 63, 53, 0.07);
 }
 
 .line-icon {
@@ -809,12 +816,12 @@ textarea {
 }
 
 .solution-section .section-title p {
-  color: rgba(255,255,255,.65);
+  color: rgba(255, 255, 255, 0.65);
 }
 
 .solution-grid {
   display: grid;
-  grid-template-columns: .9fr 1.1fr;
+  grid-template-columns: 0.9fr 1.1fr;
   gap: 100px;
   align-items: center;
 }
@@ -824,7 +831,7 @@ textarea {
   grid-template-columns: 32px 1fr;
   gap: 15px;
   padding: 17px 0;
-  border-bottom: 1px solid rgba(255,255,255,.12);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
 }
 
 .statement:first-of-type {
@@ -837,7 +844,7 @@ textarea {
 }
 
 .statement p {
-  color: rgba(255,255,255,.78);
+  color: rgba(255, 255, 255, 0.78);
   font-size: 13px;
   line-height: 1.6;
 }
@@ -857,7 +864,7 @@ textarea {
   border: 1px solid #e3ded5;
   padding: 18px;
   min-width: 190px;
-  box-shadow: 0 10px 25px rgba(0,0,0,.05);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
 }
 
 .flow-card > span {
@@ -914,7 +921,7 @@ textarea {
 }
 
 .flow-line::before {
-  content: '';
+  content: "";
   position: absolute;
   top: 0;
   bottom: 0;
@@ -986,7 +993,7 @@ textarea {
 
 .feature-top small {
   color: #a8afa9;
-  font: 600 13px 'Manrope';
+  font: 600 13px "Manrope";
 }
 
 .card-label {
@@ -1055,7 +1062,7 @@ textarea {
 }
 
 .demo-visual-section .order-mockup {
-  box-shadow: 0 25px 70px rgba(25,42,36,.1);
+  box-shadow: 0 25px 70px rgba(25, 42, 36, 0.1);
 }
 
 /* --- Pour qui ? --- */
@@ -1065,7 +1072,7 @@ textarea {
 
 .audience-grid {
   display: grid;
-  grid-template-columns: .9fr 1.1fr;
+  grid-template-columns: 0.9fr 1.1fr;
   gap: 100px;
   align-items: start;
 }
@@ -1122,19 +1129,24 @@ textarea {
 .wood-panel {
   position: absolute;
   inset: 0;
-  background: repeating-linear-gradient(97deg,#d9d1c3 0 20px,#d4cbbc 21px 23px,#e0d9cd 24px 44px);
-  opacity: .85;
+  background: repeating-linear-gradient(
+    97deg,
+    #d9d1c3 0 20px,
+    #d4cbbc 21px 23px,
+    #e0d9cd 24px 44px
+  );
+  opacity: 0.85;
 }
 
 .about-art::after {
-  content: '';
+  content: "";
   position: absolute;
   width: 55%;
   height: 70%;
   background: var(--green);
   right: -8%;
   top: -8%;
-  clip-path: polygon(35% 0,100% 0,100% 100%,0 76%);
+  clip-path: polygon(35% 0, 100% 0, 100% 100%, 0 76%);
 }
 
 .quote-card {
@@ -1145,18 +1157,18 @@ textarea {
   width: 72%;
   background: white;
   padding: 30px;
-  box-shadow: 0 15px 40px rgba(25,42,36,.14);
+  box-shadow: 0 15px 40px rgba(25, 42, 36, 0.14);
 }
 
 .quote-card span {
   color: var(--copper);
-  font: 700 40px 'Manrope';
-  line-height: .5;
+  font: 700 40px "Manrope";
+  line-height: 0.5;
 }
 
 .quote-card p {
   color: var(--green);
-  font: 600 16px/1.6 'Manrope';
+  font: 600 16px/1.6 "Manrope";
 }
 
 .about-extra {
@@ -1193,7 +1205,7 @@ textarea {
 }
 
 .cta-inner p {
-  color: rgba(255,255,255,.7);
+  color: rgba(255, 255, 255, 0.7);
   margin-bottom: 32px;
 }
 
@@ -1212,7 +1224,7 @@ textarea {
 }
 
 .footer-brand p {
-  color: rgba(255,255,255,.55);
+  color: rgba(255, 255, 255, 0.55);
   font-size: 13px;
   line-height: 1.7;
   max-width: 330px;
@@ -1223,7 +1235,7 @@ textarea {
   color: var(--copper);
   text-transform: uppercase;
   letter-spacing: 1px;
-  font: 600 10px 'Inter';
+  font: 600 10px "Inter";
   margin-bottom: 20px;
 }
 
@@ -1237,7 +1249,7 @@ textarea {
 .footer-grid a {
   border: 0;
   background: none;
-  color: rgba(255,255,255,.72);
+  color: rgba(255, 255, 255, 0.72);
   font-size: 12px;
   padding: 0;
 }
@@ -1247,16 +1259,16 @@ textarea {
 }
 
 .footer-grid span {
-  color: rgba(255,255,255,.38);
+  color: rgba(255, 255, 255, 0.38);
   font-size: 11px;
 }
 
 .footer-bottom {
-  border-top: 1px solid rgba(255,255,255,.1);
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
   padding: 24px 0;
   display: flex;
   justify-content: space-between;
-  color: rgba(255,255,255,.4);
+  color: rgba(255, 255, 255, 0.4);
   font-size: 10px;
 }
 
@@ -1296,7 +1308,7 @@ textarea {
 .page-hero p {
   max-width: 650px;
   margin: auto;
-  color: rgba(255,255,255,.68);
+  color: rgba(255, 255, 255, 0.68);
   font-size: 17px;
   line-height: 1.7;
 }
@@ -1308,7 +1320,7 @@ textarea {
 
 .feature-detail {
   display: grid;
-  grid-template-columns: .85fr 1.15fr;
+  grid-template-columns: 0.85fr 1.15fr;
   gap: 110px;
   align-items: center;
   padding: 80px 0;
@@ -1331,8 +1343,8 @@ textarea {
   position: absolute;
   right: 0;
   top: 0;
-  color: rgba(23,63,53,.08);
-  font: 700 64px 'Manrope';
+  color: rgba(23, 63, 53, 0.08);
+  font: 700 64px "Manrope";
 }
 
 .feature-detail-copy .icon-box {
@@ -1342,7 +1354,7 @@ textarea {
 .feature-detail-copy h2 {
   color: var(--copper);
   text-transform: uppercase;
-  font: 600 11px 'Inter';
+  font: 600 11px "Inter";
   letter-spacing: 1.4px;
 }
 
@@ -1377,7 +1389,7 @@ textarea {
   width: 100%;
   background: white;
   padding: 15px 25px;
-  box-shadow: 0 20px 45px rgba(23,63,53,.1);
+  box-shadow: 0 20px 45px rgba(23, 63, 53, 0.1);
 }
 
 .mini-orders > div {
@@ -1398,7 +1410,7 @@ textarea {
 .client-panel {
   width: 72%;
   background: white;
-  box-shadow: 0 20px 45px rgba(23,63,53,.1);
+  box-shadow: 0 20px 45px rgba(23, 63, 53, 0.1);
   padding: 35px;
   display: flex;
   flex-direction: column;
@@ -1417,7 +1429,7 @@ textarea {
 .missing-panel strong,
 .client-panel strong {
   color: var(--green);
-  font: 600 18px 'Manrope';
+  font: 600 18px "Manrope";
 }
 
 .missing-panel .progress {
@@ -1481,9 +1493,9 @@ textarea {
 
 .story-art::before,
 .story-art::after {
-  content: '';
+  content: "";
   position: absolute;
-  border: 1px solid rgba(23,63,53,.15);
+  border: 1px solid rgba(23, 63, 53, 0.15);
   border-radius: 50%;
 }
 
@@ -1511,7 +1523,7 @@ textarea {
 }
 
 .story-art strong {
-  font: 600 25px 'Manrope';
+  font: 600 25px "Manrope";
   margin-top: 10px;
 }
 
@@ -1525,7 +1537,7 @@ textarea {
 }
 
 .story-line::after {
-  content: '';
+  content: "";
   position: absolute;
   bottom: -5px;
   left: -4px;
@@ -1541,7 +1553,7 @@ textarea {
 
 .mission-grid {
   display: grid;
-  grid-template-columns: repeat(3,1fr);
+  grid-template-columns: repeat(3, 1fr);
   gap: 1px;
   background: var(--stone);
   margin-top: 55px;
@@ -1580,7 +1592,7 @@ textarea {
 
 .form-grid {
   display: grid;
-  grid-template-columns: .8fr 1.2fr;
+  grid-template-columns: 0.8fr 1.2fr;
   gap: 100px;
   align-items: start;
 }
@@ -1591,7 +1603,7 @@ textarea {
 
 .form-copy h1 {
   color: var(--green);
-  font-size: clamp(42px,4vw,58px);
+  font-size: clamp(42px, 4vw, 58px);
   line-height: 1.12;
   letter-spacing: -2.5px;
   margin: 20px 0;
@@ -1622,7 +1634,7 @@ textarea {
   width: 25px;
   height: 25px;
   border-radius: 50%;
-  background: rgba(214,163,106,.22);
+  background: rgba(214, 163, 106, 0.22);
   display: grid;
   place-items: center;
 }
@@ -1631,7 +1643,7 @@ textarea {
   background: white;
   border-top: 4px solid var(--green);
   padding: 45px;
-  box-shadow: 0 24px 65px rgba(23,63,53,.1);
+  box-shadow: 0 24px 65px rgba(23, 63, 53, 0.1);
   min-height: 550px;
 }
 
@@ -1685,14 +1697,16 @@ textarea {
   color: var(--ink);
   font-size: 13px;
   outline: none;
-  transition: border .2s, box-shadow .2s;
+  transition:
+    border 0.2s,
+    box-shadow 0.2s;
   resize: vertical;
 }
 
 .field input:focus,
 .field textarea:focus {
   border-color: var(--green);
-  box-shadow: 0 0 0 3px rgba(23,63,53,.08);
+  box-shadow: 0 0 0 3px rgba(23, 63, 53, 0.08);
 }
 
 .field input:invalid:not(:placeholder-shown) {
@@ -1792,10 +1806,15 @@ textarea {
 }
 
 .contact-value strong {
-  font: 600 20px/1.5 'Manrope';
+  font: 600 20px/1.5 "Manrope";
   color: var(--green);
 }
 
+.form-error {
+  margin-bottom: 14px;
+  color: #9b3a2a;
+  font-size: 13px;
+}
 /* ==========================================================
    11. Responsive (tablette, mobile) et accessibilité
    ========================================================== */
@@ -1924,7 +1943,7 @@ textarea {
   }
 
   .about-grid {
-    grid-template-columns: .8fr 1.2fr;
+    grid-template-columns: 0.8fr 1.2fr;
     gap: 50px;
   }
 
@@ -1936,7 +1955,6 @@ textarea {
   .form-grid {
     gap: 50px;
   }
-
 }
 
 /* Mobile */
@@ -2232,7 +2250,6 @@ textarea {
     border-left: 0;
     border-top: 1px solid var(--stone);
   }
-
 }
 
 /* Accessibilité : pas d'animation si l'utilisateur le demande */
@@ -2244,12 +2261,10 @@ textarea {
   *,
   *::before,
   *::after {
-    transition-duration: .01ms !important;
-    animation-duration: .01ms !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
   }
-
 }
-
 
 /* ==========================================================
    12. Ajouts : photos, 4 cartes, étapes, notes d'aperçu
@@ -2306,8 +2321,10 @@ textarea {
   position: absolute;
   top: 24px;
   right: 28px;
-  font: 700 42px 'Manrope', sans-serif;
-  color: rgba(23, 63, 53, .08);
+  font:
+    700 42px "Manrope",
+    sans-serif;
+  color: rgba(23, 63, 53, 0.08);
 }
 
 .step .icon-box {
